@@ -181,7 +181,7 @@ ext {
   jacksonVersion = "2.23.0"
   log4JVersion = "2.26.1"
   logbackVersion = "1.6.1"
-  tomcatVersion = "11.0.29"
+  tomcatVersion = "11.0.30"
   wss4jVersion = "4.0.3"
   xmlSchemaVersion = "2.3.3"
 }
