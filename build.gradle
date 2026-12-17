@@ -175,7 +175,7 @@ repositories {
 }
 
 ext {
-  cxfVersion = "4.2.4"
+  cxfVersion = "4.2.5"
   httpClient5Version = "5.6.5"
   jacksonAnnotationsVersion = "2.23"
   jacksonVersion = "2.23.0"
