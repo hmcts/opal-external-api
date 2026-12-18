@@ -201,10 +201,10 @@ dependencies {
 
   implementation 'jakarta.xml.bind:jakarta.xml.bind-api:4.0.6'
   implementation 'jakarta.xml.ws:jakarta.xml.ws-api:4.0.3'
-  wsdl2java 'com.sun.xml.bind:jaxb-ri:4.0.9'
-  wsdl2java 'com.sun.xml.bind:jaxb-xjc:4.0.9'
-  wsdl2java 'com.sun.xml.bind:jaxb-core:4.0.9'
-  wsdl2java 'com.sun.xml.bind:jaxb-impl:4.0.9'
+  wsdl2java 'com.sun.xml.bind:jaxb-ri:4.0.10'
+  wsdl2java 'com.sun.xml.bind:jaxb-xjc:4.0.10'
+  wsdl2java 'com.sun.xml.bind:jaxb-core:4.0.10'
+  wsdl2java 'com.sun.xml.bind:jaxb-impl:4.0.10'
   wsdl2java "org.apache.cxf:cxf-tools-wsdlto-core:${cxfVersion}"
   wsdl2java "org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws:${cxfVersion}"
   wsdl2java "org.apache.cxf:cxf-tools-wsdlto-databinding-jaxb:${cxfVersion}"
